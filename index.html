@@ -6,111 +6,151 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Inari Custom - Acessórios personalizados feitos à mão com muito carinho para você.">
+    <meta name="description" content="Inari Custom - Acessórios personalizados feitos à mão com carinho e criatividade.">
+    <meta name="theme-color" content="#f8f3f1">
 
     <title>Inari Custom | Acessórios Personalizados</title>
-
-    <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- CABEÇALHO -->
-    <header class="cabecalho">
+    <header class="header">
 
-        <a href="#inicio" aria-label="Página inicial da Inari Custom">
-            <img
-                class="logotipo"
-                src="assets/Inari.svg"
-                alt="Logotipo Inari Custom">
+        <a href="#inicio" class="logo">
+            <img src="assets/Inari.svg" alt="Logo Inari Custom" class="logotipo">
+            <span>Inari <strong>Custom</strong></span>
         </a>
 
-        <nav aria-label="Navegação principal">
-            <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#trabalhos">Trabalhos</a></li>
-            </ul>
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#trabalhos">Trabalhos</a>
+            <a href="#contato" class="menu-contato">Contato</a>
         </nav>
 
     </header>
 
+
+    <!-- INÍCIO -->
     <main>
 
-        <!-- SEÇÃO INICIAL -->
-        <section class="secao1" id="inicio">
+        <section class="hero" id="inicio">
 
-            <h2>Inari Custom</h2>
+            <div class="hero-overlay"></div>
 
-            <div class="conteudoPrincipal">
+            <div class="hero-content">
 
-                <h1>Acessórios Personalizados!</h1>
+                <span class="subtitulo">FEITO À MÃO, FEITO PARA VOCÊ</span>
+
+                <h1>
+                    Seu estilo,<br>
+                    sua <span>personalidade.</span>
+                </h1>
 
                 <p>
-                    Tudo feito à mão, com muito carinho para você!
+                    Acessórios personalizados, criados com carinho
+                    para transformar pequenos detalhes em momentos especiais.
                 </p>
 
-                <div class="divBotoes">
+                <div class="hero-botoes">
 
-                    <a href="#trabalhos" class="botaoPrimario">
-                        Já feitos
+                    <a href="#trabalhos" class="botao botao-principal">
+                        Conheça nossos trabalhos
+                        <span>↗</span>
                     </a>
 
-                    <a href="#servicos" class="botaoSecundario">
-                        Contato
+                    <a href="#contato" class="botao botao-secundario">
+                        Entre em contato
                     </a>
 
                 </div>
 
             </div>
 
+            <div class="hero-indicador">
+                <span></span>
+                Role para descobrir
+            </div>
+
         </section>
 
-        <!-- SEÇÃO DE SERVIÇOS -->
-        <section class="secao2" id="servicos">
 
-            <h2 class="tituloSecao">Serviços</h2>
+        <!-- SERVIÇOS -->
+        <section class="servicos secao" id="servicos">
 
-            <p class="descricaoSecao">
-                Conheça nossas redes sociais e acompanhe nossas novidades!
-            </p>
+            <div class="secao-cabecalho">
 
-            <div class="divCards">
+                <span class="subtitulo">CONECTE-SE COM A GENTE</span>
 
-                <!-- CARD REDE SOCIAL -->
+                <h2>
+                    Muito mais que<br>
+                    <span>acessórios.</span>
+                </h2>
+
+                <p>
+                    Acompanhe nossa criatividade, conheça nossas novidades
+                    e descubra como cada peça ganha vida.
+                </p>
+
+            </div>
+
+
+            <div class="cards-container">
+
                 <article class="card">
 
-                    <img
-                        src="assets/socialmedia.svg.png"
-                        alt="Ícone de rede social">
+                    <div class="card-icone">
+                        <img src="assets/socialmedia.svg.png" alt="Ícone de redes sociais">
+                    </div>
 
-                    <h3>Rede Social</h3>
+                    <span class="card-numero">01 / SOCIAL</span>
+
+                    <h3>Instagram</h3>
 
                     <p>
-                        Siga nossa rede social para acompanhar tudo.
+                        Siga nossas redes sociais e acompanhe
+                        as novidades, criações e lançamentos.
                     </p>
+
+                    <a href="https://www.instagram.com/SEU_USUARIO/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="card-link">
+                        Conhecer Instagram <span>↗</span>
+                    </a>
 
                 </article>
 
-                <!-- CARD TIKTOK -->
+
                 <article class="card">
 
-                    <img
-                        src="assets/tiktok.png"
-                        alt="Ícone do TikTok">
+                    <div class="card-icone">
+                        <img src="assets/tiktok.png" alt="Ícone do TikTok">
+                    </div>
+
+                    <span class="card-numero">02 / VÍDEOS</span>
 
                     <h3>TikTok</h3>
 
                     <p>
-                        Acompanhe o passo a passo em nosso TikTok.
+                        Veja os bastidores, os processos de criação
+                        e cada detalhe dos nossos personalizados.
                     </p>
+
+                    <a href="https://www.tiktok.com/@SEU_USUARIO"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="card-link">
+                        Conhecer TikTok <span>↗</span>
+                    </a>
 
                 </article>
 
@@ -118,44 +158,105 @@
 
         </section>
 
-        <!-- SEÇÃO DE TRABALHOS -->
-        <section class="secaoTrabalhos" id="trabalhos">
 
-            <h2 class="tituloSecao">Trabalhos</h2>
+        <!-- TRABALHOS -->
+        <section class="trabalhos secao" id="trabalhos">
 
-            <p class="descricaoSecao">
-                Exemplos de personalizados feitos com carinho para você.
-            </p>
+            <div class="trabalhos-cabecalho">
 
-            <div class="divimagens">
+                <div>
+                    <span class="subtitulo">NOSSA CRIATIVIDADE EM CADA DETALHE</span>
 
-                <img src="assets/img1.jpg" alt="Exemplo de acessório personalizado 1">
+                    <h2>
+                        Feitos com <span>carinho.</span>
+                    </h2>
 
-                <img src="assets/img2.jpg" alt="Exemplo de acessório personalizado 2">
+                    <p>
+                        Cada peça tem sua própria personalidade.
+                        Confira alguns dos nossos trabalhos!
+                    </p>
+                </div>
 
-                <img src="assets/img3.jpg" alt="Exemplo de acessório personalizado 3">
-
-                <img src="assets/img4.jpg" alt="Exemplo de acessório personalizado 4">
+                <span class="trabalhos-detalhe">INARI CUSTOM ©</span>
 
             </div>
+
+
+            <div class="galeria">
+
+                <figure class="galeria-item">
+                    <img src="assets/img1.jpg" alt="Acessório personalizado 1" loading="lazy">
+                    <figcaption>Criação especial 01</figcaption>
+                </figure>
+
+                <figure class="galeria-item">
+                    <img src="assets/img2.jpg" alt="Acessório personalizado 2" loading="lazy">
+                    <figcaption>Criação especial 02</figcaption>
+                </figure>
+
+                <figure class="galeria-item">
+                    <img src="assets/img3.jpg" alt="Acessório personalizado 3" loading="lazy">
+                    <figcaption>Criação especial 03</figcaption>
+                </figure>
+
+                <figure class="galeria-item">
+                    <img src="assets/img4.jpg" alt="Acessório personalizado 4" loading="lazy">
+                    <figcaption>Criação especial 04</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="contato secao" id="contato">
+
+            <span class="subtitulo">VAMOS CRIAR ALGO ESPECIAL?</span>
+
+            <h2>
+                Sua ideia merece<br>
+                <span>ganhar vida.</span>
+            </h2>
+
+            <p>
+                Gostou de algum trabalho ou tem uma ideia de acessório personalizado?
+                Entre em contato com a gente!
+            </p>
+
+            <!-- Substitua pelo link real do WhatsApp -->
+            <a href="https://wa.me/55SEUNUMERO"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="botao botao-contato">
+                Fale conosco pelo WhatsApp <span>↗</span>
+            </a>
 
         </section>
 
     </main>
 
+
     <!-- RODAPÉ -->
-    <footer class="rodape">
+    <footer class="footer">
 
-        <p>
+        <a href="#inicio" class="logo footer-logo">
+            <img src="assets/Inari.svg" alt="Logo Inari Custom">
+            <span>Inari <strong>Custom</strong></span>
+        </a>
+
+        <p>Feito à mão, com carinho para você. ♡</p>
+
+        <a href="#inicio" class="voltar-topo">
+            Voltar ao topo ↑
+        </a>
+
+        <span class="copyright">
             © 2026 Inari Custom. Todos os direitos reservados.
-        </p>
-
-        <p>
-            Feito à mão, com carinho para você!
-        </p>
+        </span>
 
     </footer>
 
 </body>
-
 </html>
+
